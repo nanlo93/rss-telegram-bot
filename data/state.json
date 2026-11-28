@@ -2,6 +2,16 @@
   "update_offset": 241577164,
   "seen": {
     "1": [
+      "https://news.hada.io/topic?id=38013",
+      "https://news.hada.io/topic?id=38012",
+      "https://news.hada.io/topic?id=38011",
+      "https://news.hada.io/topic?id=38010",
+      "https://news.hada.io/topic?id=38009",
+      "https://news.hada.io/topic?id=38008",
+      "https://news.hada.io/topic?id=38007",
+      "https://news.hada.io/topic?id=38006",
+      "https://news.hada.io/topic?id=38005",
+      "https://news.hada.io/topic?id=38003",
       "https://news.hada.io/topic?id=37998",
       "https://news.hada.io/topic?id=37996",
       "https://news.hada.io/topic?id=37995",
@@ -291,17 +301,7 @@
       "https://news.hada.io/topic?id=37566",
       "https://news.hada.io/topic?id=37564",
       "https://news.hada.io/topic?id=37563",
-      "https://news.hada.io/topic?id=37561",
-      "https://news.hada.io/topic?id=37560",
-      "https://news.hada.io/topic?id=37559",
-      "https://news.hada.io/topic?id=37558",
-      "https://news.hada.io/topic?id=37557",
-      "https://news.hada.io/topic?id=37556",
-      "https://news.hada.io/topic?id=37555",
-      "https://news.hada.io/topic?id=37554",
-      "https://news.hada.io/topic?id=37553",
-      "https://news.hada.io/topic?id=37552",
-      "https://news.hada.io/topic?id=37551"
+      "https://news.hada.io/topic?id=37561"
     ]
   },
   "fails": {},
@@ -757,24 +757,79 @@
         "id": "https://news.hada.io/topic?id=37998",
         "title": "낙관적 업데이트가 신뢰를 갉아먹는 이유",
         "link": "https://news.hada.io/topic?id=37998"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38003",
+        "title": "작별 인사: Heretic 개발 활동 종료와 저장소 아카이브",
+        "link": "https://news.hada.io/topic?id=38003"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38005",
+        "title": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
+        "link": "https://news.hada.io/topic?id=38005"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38006",
+        "title": "KOCW 서비스 종료",
+        "link": "https://news.hada.io/topic?id=38006"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38007",
+        "title": "`ASan을 켜면 서버가 main() 전에 죽던 flaky 크래시 — 원인은 코드가 아니라 ASLR`",
+        "link": "https://news.hada.io/topic?id=38007"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38008",
+        "title": "Audible, 구매한 오디오북 다운로드 옵션 제거",
+        "link": "https://news.hada.io/topic?id=38008"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38009",
+        "title": "Paolo Soleri가 애리조나 사막에 세운 유토피아적 생태도시",
+        "link": "https://news.hada.io/topic?id=38009"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38010",
+        "title": "Diablo II - 단순한 보상 반복을 확장한 액션 RPG의 설계와 개발 과정",
+        "link": "https://news.hada.io/topic?id=38010"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38011",
+        "title": "Hugging Face의 악성코드 숨긴 GGUF LLM 모델, 다운로드 2,400건 넘어",
+        "link": "https://news.hada.io/topic?id=38011"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38012",
+        "title": "모델의 능력을 몰래 떨어뜨리는 것은 사보타주다",
+        "link": "https://news.hada.io/topic?id=38012"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38013",
+        "title": "16세기 지도첩 같은 3D 판타지 지도 만들기",
+        "link": "https://news.hada.io/topic?id=38013"
       }
     ]
   },
   "dropped": {},
-  "outbox": [],
+  "outbox": [
+    {
+      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 4건이 피드에서 밀려나 알리지 못했습니다.",
+      "kind": "notice"
+    }
+  ],
   "rebase": {},
   "deferred": {
     "1": [
-      "https://news.hada.io/topic?id=37999",
-      "https://news.hada.io/topic?id=38000",
-      "https://news.hada.io/topic?id=38001",
-      "https://news.hada.io/topic?id=38002",
-      "https://news.hada.io/topic?id=38003",
-      "https://news.hada.io/topic?id=38005",
-      "https://news.hada.io/topic?id=38006",
-      "https://news.hada.io/topic?id=38007",
-      "https://news.hada.io/topic?id=38008",
-      "https://news.hada.io/topic?id=38009"
+      "https://news.hada.io/topic?id=38014",
+      "https://news.hada.io/topic?id=38016",
+      "https://news.hada.io/topic?id=38017",
+      "https://news.hada.io/topic?id=38018",
+      "https://news.hada.io/topic?id=38019",
+      "https://news.hada.io/topic?id=38020",
+      "https://news.hada.io/topic?id=38021",
+      "https://news.hada.io/topic?id=38022",
+      "https://news.hada.io/topic?id=38023",
+      "https://news.hada.io/topic?id=38024"
     ]
   },
   "lost": {},
