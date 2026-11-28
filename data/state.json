@@ -309,56 +309,6 @@
   "pending": {
     "1": [
       {
-        "id": "https://news.hada.io/topic?id=37818",
-        "title": "여행 가방에 들어가는 이탈리아 접이식 자전거 디자인",
-        "link": "https://news.hada.io/topic?id=37818"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37819",
-        "title": "PenGPT: 손글씨와 스케치를 위한 생성형 Transformer",
-        "link": "https://news.hada.io/topic?id=37819"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37822",
-        "title": "Button Sounds - 전문적으로 녹음한 버튼 클릭과 누름 소리 모음",
-        "link": "https://news.hada.io/topic?id=37822"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37823",
-        "title": "USB-C 분리하기: 포트 하나에서 USB 3와 USB 2 함께 쓰기",
-        "link": "https://news.hada.io/topic?id=37823"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37824",
-        "title": "샌드박스에 격리된 모델도 추론 서버를 통해 통신할 수 있음",
-        "link": "https://news.hada.io/topic?id=37824"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37826",
-        "title": "나는 요즘 부엌에서 와인을 마시고 있다",
-        "link": "https://news.hada.io/topic?id=37826"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37827",
-        "title": "Gemini가 ‘반짝반짝 작은 별’ 가사를 알려 달라는 요청을 거부함",
-        "link": "https://news.hada.io/topic?id=37827"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37829",
-        "title": "Per Vognsen이 살펴본 AVX-512의 렉싱과 파싱 성능 영향",
-        "link": "https://news.hada.io/topic?id=37829"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37831",
-        "title": "Show GN: gpgpru - 고2가 만들어본 gpgpu crate",
-        "link": "https://news.hada.io/topic?id=37831"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37832",
-        "title": "iOS Safari의 60 FPS 제한을 우회해 네이티브처럼 느껴지는 웹 애플리케이션 만들기",
-        "link": "https://news.hada.io/topic?id=37832"
-      },
-      {
         "id": "https://news.hada.io/topic?id=37843",
         "title": "Just a Few Bugs - Pixel 취약점 95건 신고와 Google 보상 절차의 문제",
         "link": "https://news.hada.io/topic?id=37843"
@@ -811,12 +761,7 @@
     ]
   },
   "dropped": {},
-  "outbox": [
-    {
-      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 1건이 피드에서 밀려나 알리지 못했습니다.",
-      "kind": "notice"
-    }
-  ],
+  "outbox": [],
   "rebase": {},
   "deferred": {
     "1": [
