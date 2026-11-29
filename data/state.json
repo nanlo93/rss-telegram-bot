@@ -309,56 +309,6 @@
   "pending": {
     "1": [
       {
-        "id": "https://news.hada.io/topic?id=37908",
-        "title": "Moat: OpenRouter를 대체하는 서비스",
-        "link": "https://news.hada.io/topic?id=37908"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37909",
-        "title": "45°C 냉각수 입구 온도가 칠러를 퇴장시켰다. 대부분은 아직 눈치채지 못했다",
-        "link": "https://news.hada.io/topic?id=37909"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37910",
-        "title": "재미를 위해, 수익 없이 작은 태평양 섬에 공중전화 설치하기",
-        "link": "https://news.hada.io/topic?id=37910"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37911",
-        "title": "Geminispace에 들어가기, 텍스트 중심 Gemini 네트워크로 블로그 옮기기",
-        "link": "https://news.hada.io/topic?id=37911"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37912",
-        "title": "널 원뿔에서 출발한 중력의 대수적 양자화",
-        "link": "https://news.hada.io/topic?id=37912"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37913",
-        "title": "CIA 비기밀 시스템, 사이버공격으로 침해당해",
-        "link": "https://news.hada.io/topic?id=37913"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37914",
-        "title": "재미로 AWS Lambda에서 Qwen 서빙하기, 비용은 80배 넘게",
-        "link": "https://news.hada.io/topic?id=37914"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37915",
-        "title": "AI가 완치한 질병 추적하기",
-        "link": "https://news.hada.io/topic?id=37915"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37916",
-        "title": "미증명 가정 없이 준지수 시간에 정수 소인수분해",
-        "link": "https://news.hada.io/topic?id=37916"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37917",
-        "title": "Llama.cpp용 AMD 특화 패치",
-        "link": "https://news.hada.io/topic?id=37917"
-      },
-      {
         "id": "https://news.hada.io/topic?id=37931",
         "title": "리만 가설이란 무엇인가? 시각적으로 이해하기",
         "link": "https://news.hada.io/topic?id=37931"
@@ -811,12 +761,7 @@
     ]
   },
   "dropped": {},
-  "outbox": [
-    {
-      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 10건이 피드에서 밀려나 알리지 못했습니다.",
-      "kind": "notice"
-    }
-  ],
+  "outbox": [],
   "rebase": {},
   "deferred": {
     "1": [
