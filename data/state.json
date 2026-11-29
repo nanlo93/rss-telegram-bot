@@ -309,56 +309,6 @@
   "pending": {
     "1": [
       {
-        "id": "https://news.hada.io/topic?id=37891",
-        "title": "베어메탈 Qwen - 순수 어셈블리 24KB OS에서 Qwen3-0.6B 실행",
-        "link": "https://news.hada.io/topic?id=37891"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37893",
-        "title": "Show GN: sol-astrizer: 모든 LLM이 GPT 6.2처럼 말하게 된다면",
-        "link": "https://news.hada.io/topic?id=37893"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37894",
-        "title": "Show GN: 배럴 - 광고 차단 브라우저와 다운로드 매니저를 하나로 합친 Android 앱",
-        "link": "https://news.hada.io/topic?id=37894"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37896",
-        "title": "NFS2ROOT: Linux 커널 NFS 서버에 12년간 존재한 인증 전 원격 루트 취약점",
-        "link": "https://news.hada.io/topic?id=37896"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37897",
-        "title": "minipg: PostgreSQL을 단일 실행 파일로 실행하기",
-        "link": "https://news.hada.io/topic?id=37897"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37899",
-        "title": "Intel One Mono - 개발자 가독성을 고려한 고정폭 글꼴",
-        "link": "https://news.hada.io/topic?id=37899"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37900",
-        "title": "Rustc의 차세대 트레이트 해결기 최적화",
-        "link": "https://news.hada.io/topic?id=37900"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37901",
-        "title": "Lions의 Unix 해설서가 20년 동안 몰래 복사된 이유",
-        "link": "https://news.hada.io/topic?id=37901"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37902",
-        "title": "Euro-Office, Nextcloud Office Desktop 앱으로 데스크톱에 진출",
-        "link": "https://news.hada.io/topic?id=37902"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37903",
-        "title": "재무부 CIO, 본업 대신 바이브 코딩에 너무 바쁜 상태 #147",
-        "link": "https://news.hada.io/topic?id=37903"
-      },
-      {
         "id": "https://news.hada.io/topic?id=37908",
         "title": "Moat: OpenRouter를 대체하는 서비스",
         "link": "https://news.hada.io/topic?id=37908"
@@ -811,12 +761,7 @@
     ]
   },
   "dropped": {},
-  "outbox": [
-    {
-      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 1건이 피드에서 밀려나 알리지 못했습니다.",
-      "kind": "notice"
-    }
-  ],
+  "outbox": [],
   "rebase": {},
   "deferred": {
     "1": [
