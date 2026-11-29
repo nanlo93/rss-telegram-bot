@@ -2,6 +2,16 @@
   "update_offset": 241577164,
   "seen": {
     "1": [
+      "https://news.hada.io/topic?id=38046",
+      "https://news.hada.io/topic?id=38044",
+      "https://news.hada.io/topic?id=38039",
+      "https://news.hada.io/topic?id=38035",
+      "https://news.hada.io/topic?id=38033",
+      "https://news.hada.io/topic?id=38031",
+      "https://news.hada.io/topic?id=38030",
+      "https://news.hada.io/topic?id=38029",
+      "https://news.hada.io/topic?id=38027",
+      "https://news.hada.io/topic?id=38026",
       "https://news.hada.io/topic?id=38024",
       "https://news.hada.io/topic?id=38023",
       "https://news.hada.io/topic?id=38022",
@@ -291,17 +301,7 @@
       "https://news.hada.io/topic?id=37592",
       "https://news.hada.io/topic?id=37591",
       "https://news.hada.io/topic?id=37590",
-      "https://news.hada.io/topic?id=37589",
-      "https://news.hada.io/topic?id=37588",
-      "https://news.hada.io/topic?id=37586",
-      "https://news.hada.io/topic?id=37585",
-      "https://news.hada.io/topic?id=37584",
-      "https://news.hada.io/topic?id=37583",
-      "https://news.hada.io/topic?id=37582",
-      "https://news.hada.io/topic?id=37581",
-      "https://news.hada.io/topic?id=37580",
-      "https://news.hada.io/topic?id=37578",
-      "https://news.hada.io/topic?id=37577"
+      "https://news.hada.io/topic?id=37589"
     ]
   },
   "fails": {},
@@ -757,24 +757,79 @@
         "id": "https://news.hada.io/topic?id=38024",
         "title": "Patrick Collison, 거리 시설물에 대해서는 틀렸습니다!",
         "link": "https://news.hada.io/topic?id=38024"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38026",
+        "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
+        "link": "https://news.hada.io/topic?id=38026"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38027",
+        "title": "캘리포니아 Manhattan Beach 남서쪽 5km에서 규모 5.0 지진 발생",
+        "link": "https://news.hada.io/topic?id=38027"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38029",
+        "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+        "link": "https://news.hada.io/topic?id=38029"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38030",
+        "title": "Minecraft, Bukkit, GPL에 관한 이야기 (2020)",
+        "link": "https://news.hada.io/topic?id=38030"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38031",
+        "title": "내 게임을 C3로 다시 작성했다",
+        "link": "https://news.hada.io/topic?id=38031"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38033",
+        "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
+        "link": "https://news.hada.io/topic?id=38033"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38035",
+        "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
+        "link": "https://news.hada.io/topic?id=38035"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38039",
+        "title": "PocketBase가 GitHub를 떠남",
+        "link": "https://news.hada.io/topic?id=38039"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38044",
+        "title": "도대체 무슨 일이 벌어지는지 이해하는 것의 중요성",
+        "link": "https://news.hada.io/topic?id=38044"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38046",
+        "title": "유출된 Rosstat 데이터에서 러시아군 전쟁 사망자 50만 명 드러나",
+        "link": "https://news.hada.io/topic?id=38046"
       }
     ]
   },
   "dropped": {},
-  "outbox": [],
+  "outbox": [
+    {
+      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 1건이 피드에서 밀려나 알리지 못했습니다.",
+      "kind": "notice"
+    }
+  ],
   "rebase": {},
   "deferred": {
     "1": [
-      "https://news.hada.io/topic?id=38025",
-      "https://news.hada.io/topic?id=38026",
-      "https://news.hada.io/topic?id=38027",
-      "https://news.hada.io/topic?id=38029",
-      "https://news.hada.io/topic?id=38030",
-      "https://news.hada.io/topic?id=38031",
-      "https://news.hada.io/topic?id=38033",
-      "https://news.hada.io/topic?id=38035",
-      "https://news.hada.io/topic?id=38039",
-      "https://news.hada.io/topic?id=38044"
+      "https://news.hada.io/topic?id=38048",
+      "https://news.hada.io/topic?id=38049",
+      "https://news.hada.io/topic?id=38051",
+      "https://news.hada.io/topic?id=38052",
+      "https://news.hada.io/topic?id=38053",
+      "https://news.hada.io/topic?id=38054",
+      "https://news.hada.io/topic?id=38055",
+      "https://news.hada.io/topic?id=38056",
+      "https://news.hada.io/topic?id=38058",
+      "https://news.hada.io/topic?id=38059"
     ]
   },
   "lost": {},
