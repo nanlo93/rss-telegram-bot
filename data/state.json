@@ -2,6 +2,16 @@
   "update_offset": 241577164,
   "seen": {
     "1": [
+      "https://news.hada.io/topic?id=38109",
+      "https://news.hada.io/topic?id=38108",
+      "https://news.hada.io/topic?id=38107",
+      "https://news.hada.io/topic?id=38106",
+      "https://news.hada.io/topic?id=38104",
+      "https://news.hada.io/topic?id=38103",
+      "https://news.hada.io/topic?id=38101",
+      "https://news.hada.io/topic?id=38099",
+      "https://news.hada.io/topic?id=38094",
+      "https://news.hada.io/topic?id=38093",
       "https://news.hada.io/topic?id=38085",
       "https://news.hada.io/topic?id=38084",
       "https://news.hada.io/topic?id=38083",
@@ -291,17 +301,7 @@
       "https://news.hada.io/topic?id=37636",
       "https://news.hada.io/topic?id=37629",
       "https://news.hada.io/topic?id=37628",
-      "https://news.hada.io/topic?id=37627",
-      "https://news.hada.io/topic?id=37626",
-      "https://news.hada.io/topic?id=37625",
-      "https://news.hada.io/topic?id=37624",
-      "https://news.hada.io/topic?id=37622",
-      "https://news.hada.io/topic?id=37621",
-      "https://news.hada.io/topic?id=37620",
-      "https://news.hada.io/topic?id=37618",
-      "https://news.hada.io/topic?id=37617",
-      "https://news.hada.io/topic?id=37616",
-      "https://news.hada.io/topic?id=37615"
+      "https://news.hada.io/topic?id=37627"
     ]
   },
   "fails": {},
@@ -757,24 +757,79 @@
         "id": "https://news.hada.io/topic?id=38085",
         "title": "난 Ubuntu의 Snap이 진짜 싫다",
         "link": "https://news.hada.io/topic?id=38085"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38093",
+        "title": "Google 계정이 차단됐나요?",
+        "link": "https://news.hada.io/topic?id=38093"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38094",
+        "title": "집 안 먼지 속 미세플라스틱",
+        "link": "https://news.hada.io/topic?id=38094"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38099",
+        "title": "과소평가된 감사할 이유들 VI",
+        "link": "https://news.hada.io/topic?id=38099"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38101",
+        "title": "Claude와 내가 왜소행성 후보를 발견했다",
+        "link": "https://news.hada.io/topic?id=38101"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38103",
+        "title": "Show GN: AI 구독료 계산기 – 겹치는 AI 구독과 한 달에 줄일 수 있는 돈 (가입·저장 없음)",
+        "link": "https://news.hada.io/topic?id=38103"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38104",
+        "title": "양자내성 암호화 도입 현황",
+        "link": "https://news.hada.io/topic?id=38104"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38106",
+        "title": "ICE, 이민자 체포 위한 Flock 카메라 사용 급증",
+        "link": "https://news.hada.io/topic?id=38106"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38107",
+        "title": "Show GN: Meshive - 에이전트로 GPU를 통한 ComfyUI, Task를 돌리는 GPU 클라우드",
+        "link": "https://news.hada.io/topic?id=38107"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38108",
+        "title": "Show GN: Torsher - Docker 컨테이너 하나로 운영하는 TV 중심 셀프호스팅 미디어 센터",
+        "link": "https://news.hada.io/topic?id=38108"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38109",
+        "title": "리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?",
+        "link": "https://news.hada.io/topic?id=38109"
       }
     ]
   },
   "dropped": {},
-  "outbox": [],
+  "outbox": [
+    {
+      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 6건이 피드에서 밀려나 알리지 못했습니다.",
+      "kind": "notice"
+    }
+  ],
   "rebase": {},
   "deferred": {
     "1": [
-      "https://news.hada.io/topic?id=38086",
-      "https://news.hada.io/topic?id=38087",
-      "https://news.hada.io/topic?id=38088",
-      "https://news.hada.io/topic?id=38090",
-      "https://news.hada.io/topic?id=38091",
-      "https://news.hada.io/topic?id=38092",
-      "https://news.hada.io/topic?id=38093",
-      "https://news.hada.io/topic?id=38094",
-      "https://news.hada.io/topic?id=38099",
-      "https://news.hada.io/topic?id=38101"
+      "https://news.hada.io/topic?id=38110",
+      "https://news.hada.io/topic?id=38111",
+      "https://news.hada.io/topic?id=38113",
+      "https://news.hada.io/topic?id=38114",
+      "https://news.hada.io/topic?id=38116",
+      "https://news.hada.io/topic?id=38117",
+      "https://news.hada.io/topic?id=38118",
+      "https://news.hada.io/topic?id=38121",
+      "https://news.hada.io/topic?id=38122",
+      "https://news.hada.io/topic?id=38124"
     ]
   },
   "lost": {},
