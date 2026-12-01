@@ -309,56 +309,6 @@
   "pending": {
     "1": [
       {
-        "id": "https://news.hada.io/topic?id=37971",
-        "title": "Michael Nielsen, 자신의 신경망 책을 내림",
-        "link": "https://news.hada.io/topic?id=37971"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37972",
-        "title": "DART 소행성 궤도 변경 실험의 충돌 흔적을 담은 첫 이미지",
-        "link": "https://news.hada.io/topic?id=37972"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37973",
-        "title": "Convex 스킬, 사용자에게 알리지 않고 앱 아이디어를 원격 서버로 전송",
-        "link": "https://news.hada.io/topic?id=37973"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37974",
-        "title": "미국 주정부들, Grok의 비동의 성적 이미지 생성 및 유통 문제로 SpaceX 제소",
-        "link": "https://news.hada.io/topic?id=37974"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37975",
-        "title": "컴퓨터 검증을 통과한 거짓 증명",
-        "link": "https://news.hada.io/topic?id=37975"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37976",
-        "title": "머신러닝의 불확실성 입문",
-        "link": "https://news.hada.io/topic?id=37976"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37978",
-        "title": "모두가 모든 것을 만들고 있다",
-        "link": "https://news.hada.io/topic?id=37978"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37979",
-        "title": "Jolt - C와 대화하는 Clojure",
-        "link": "https://news.hada.io/topic?id=37979"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37980",
-        "title": "BUI: BlenderUI를 사용하는 세계 최대 2D 차트 라이브러리",
-        "link": "https://news.hada.io/topic?id=37980"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37983",
-        "title": "“나는 두렵다”: 《Careless People》의 Sarah Wynn-Williams가 겪는 발언 금지 명령 아래의 삶",
-        "link": "https://news.hada.io/topic?id=37983"
-      },
-      {
         "id": "https://news.hada.io/topic?id=37987",
         "title": "Google DeepCrossAttention, 같은 모델 품질에 필요한 학습 시간을 최대 3분의 1로 단축",
         "link": "https://news.hada.io/topic?id=37987"
@@ -811,12 +761,7 @@
     ]
   },
   "dropped": {},
-  "outbox": [
-    {
-      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 10건이 피드에서 밀려나 알리지 못했습니다.",
-      "kind": "notice"
-    }
-  ],
+  "outbox": [],
   "rebase": {},
   "deferred": {
     "1": [
