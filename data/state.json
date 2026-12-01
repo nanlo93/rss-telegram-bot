@@ -2,6 +2,16 @@
   "update_offset": 241577164,
   "seen": {
     "1": [
+      "https://news.hada.io/topic?id=38164",
+      "https://news.hada.io/topic?id=38163",
+      "https://news.hada.io/topic?id=38162",
+      "https://news.hada.io/topic?id=38161",
+      "https://news.hada.io/topic?id=38160",
+      "https://news.hada.io/topic?id=38159",
+      "https://news.hada.io/topic?id=38158",
+      "https://news.hada.io/topic?id=38156",
+      "https://news.hada.io/topic?id=38155",
+      "https://news.hada.io/topic?id=38154",
       "https://news.hada.io/topic?id=38109",
       "https://news.hada.io/topic?id=38108",
       "https://news.hada.io/topic?id=38107",
@@ -291,17 +301,7 @@
       "https://news.hada.io/topic?id=37647",
       "https://news.hada.io/topic?id=37646",
       "https://news.hada.io/topic?id=37645",
-      "https://news.hada.io/topic?id=37644",
-      "https://news.hada.io/topic?id=37643",
-      "https://news.hada.io/topic?id=37642",
-      "https://news.hada.io/topic?id=37641",
-      "https://news.hada.io/topic?id=37640",
-      "https://news.hada.io/topic?id=37639",
-      "https://news.hada.io/topic?id=37638",
-      "https://news.hada.io/topic?id=37636",
-      "https://news.hada.io/topic?id=37629",
-      "https://news.hada.io/topic?id=37628",
-      "https://news.hada.io/topic?id=37627"
+      "https://news.hada.io/topic?id=37644"
     ]
   },
   "fails": {},
@@ -757,24 +757,79 @@
         "id": "https://news.hada.io/topic?id=38109",
         "title": "리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?",
         "link": "https://news.hada.io/topic?id=38109"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38154",
+        "title": "British Airways, SSL 인증서 만료로 오늘 Wi-Fi 이용 불가",
+        "link": "https://news.hada.io/topic?id=38154"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38155",
+        "title": "혼자 만든 웹 MMORPG가 누적 9만 시간을 넘기며 겪은 일들",
+        "link": "https://news.hada.io/topic?id=38155"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38156",
+        "title": "Advent of Code 2026 - 12월 1일 첫 퍼즐 공개 예정",
+        "link": "https://news.hada.io/topic?id=38156"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38158",
+        "title": "Show GN: Floaterm: Float AGI Project (플로텀) - 세션이 바뀌어도 기억과 할 일을 이어받는 맥용 터미널",
+        "link": "https://news.hada.io/topic?id=38158"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38159",
+        "title": "Astrobook - Astro 기반의 가벼운 Storybook 대안",
+        "link": "https://news.hada.io/topic?id=38159"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38160",
+        "title": "Anthropic의 격자 암호 연구 결과에 대한 CIRG의 초기 평가",
+        "link": "https://news.hada.io/topic?id=38160"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38161",
+        "title": "미래에 대한 통제권은 인간에게 남아 있어야 한다",
+        "link": "https://news.hada.io/topic?id=38161"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38162",
+        "title": "에이전트 하네스 비쥬얼 가이드",
+        "link": "https://news.hada.io/topic?id=38162"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38163",
+        "title": "Show GN: 고팡 HWP→HWPX - 공공문서 1,061건을 한글 저장본과 같게 바꾸는 웹 변환기",
+        "link": "https://news.hada.io/topic?id=38163"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38164",
+        "title": "Windows는 지금까지 삭제한 모든 사진의 썸네일을 보관함",
+        "link": "https://news.hada.io/topic?id=38164"
       }
     ]
   },
   "dropped": {},
-  "outbox": [],
+  "outbox": [
+    {
+      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 10건이 피드에서 밀려나 알리지 못했습니다.",
+      "kind": "notice"
+    }
+  ],
   "rebase": {},
   "deferred": {
     "1": [
-      "https://news.hada.io/topic?id=38110",
-      "https://news.hada.io/topic?id=38111",
-      "https://news.hada.io/topic?id=38113",
-      "https://news.hada.io/topic?id=38114",
-      "https://news.hada.io/topic?id=38116",
-      "https://news.hada.io/topic?id=38117",
-      "https://news.hada.io/topic?id=38118",
-      "https://news.hada.io/topic?id=38121",
-      "https://news.hada.io/topic?id=38122",
-      "https://news.hada.io/topic?id=38124"
+      "https://news.hada.io/topic?id=38165",
+      "https://news.hada.io/topic?id=38166",
+      "https://news.hada.io/topic?id=38167",
+      "https://news.hada.io/topic?id=38168",
+      "https://news.hada.io/topic?id=38169",
+      "https://news.hada.io/topic?id=38170",
+      "https://news.hada.io/topic?id=38171",
+      "https://news.hada.io/topic?id=38172",
+      "https://news.hada.io/topic?id=38173",
+      "https://news.hada.io/topic?id=38174"
     ]
   },
   "lost": {},
