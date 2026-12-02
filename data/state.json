@@ -2,6 +2,16 @@
   "update_offset": 241577164,
   "seen": {
     "1": [
+      "https://news.hada.io/topic?id=38231",
+      "https://news.hada.io/topic?id=38230",
+      "https://news.hada.io/topic?id=38229",
+      "https://news.hada.io/topic?id=38228",
+      "https://news.hada.io/topic?id=38227",
+      "https://news.hada.io/topic?id=38226",
+      "https://news.hada.io/topic?id=38223",
+      "https://news.hada.io/topic?id=38222",
+      "https://news.hada.io/topic?id=38216",
+      "https://news.hada.io/topic?id=38215",
       "https://news.hada.io/topic?id=38191",
       "https://news.hada.io/topic?id=38190",
       "https://news.hada.io/topic?id=38189",
@@ -291,17 +301,7 @@
       "https://news.hada.io/topic?id=37671",
       "https://news.hada.io/topic?id=37670",
       "https://news.hada.io/topic?id=37665",
-      "https://news.hada.io/topic?id=37664",
-      "https://news.hada.io/topic?id=37663",
-      "https://news.hada.io/topic?id=37662",
-      "https://news.hada.io/topic?id=37661",
-      "https://news.hada.io/topic?id=37660",
-      "https://news.hada.io/topic?id=37659",
-      "https://news.hada.io/topic?id=37658",
-      "https://news.hada.io/topic?id=37657",
-      "https://news.hada.io/topic?id=37656",
-      "https://news.hada.io/topic?id=37655",
-      "https://news.hada.io/topic?id=37654"
+      "https://news.hada.io/topic?id=37664"
     ]
   },
   "fails": {},
@@ -757,24 +757,79 @@
         "id": "https://news.hada.io/topic?id=38191",
         "title": "Cloudflare, System One 추출 모델 Clairic의 가중치 공개",
         "link": "https://news.hada.io/topic?id=38191"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38215",
+        "title": "Cursor가 이제 Grok Build가 됩니다",
+        "link": "https://news.hada.io/topic?id=38215"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38216",
+        "title": "워런 버핏 별세",
+        "link": "https://news.hada.io/topic?id=38216"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38222",
+        "title": "ATProto의 비공개 데이터 프로토콜, 베타 출시",
+        "link": "https://news.hada.io/topic?id=38222"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38223",
+        "title": "Show GN: lmux - 가볍고 한글 입력이 안 깨지는 Claude Code·Codex용 macOS 터미널",
+        "link": "https://news.hada.io/topic?id=38223"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38226",
+        "title": "GTA 6와 저작권의 무기화",
+        "link": "https://news.hada.io/topic?id=38226"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38227",
+        "title": "Show GN: vibe-check: 내 2026년 Claude Code / Codex 사용패턴 결산을 영수증 한 장으로 뽑아드립니다!",
+        "link": "https://news.hada.io/topic?id=38227"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38228",
+        "title": "AI Slop : 리뷰에서 같은 질문이 돌아올 때",
+        "link": "https://news.hada.io/topic?id=38228"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38229",
+        "title": "Show GN: Equalang - 수식·표 레이아웃을 유지하는 PDF 번역과 웹·영상·통화 대조 번역기",
+        "link": "https://news.hada.io/topic?id=38229"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38230",
+        "title": "Voxtral Transcribe 3: 내부 구조 살펴보기",
+        "link": "https://news.hada.io/topic?id=38230"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38231",
+        "title": "Show GN: HIMI – 기구 없이 집에서 하는 맨몸 운동, 체력을 재서 8주 계획을 짜 주는 iOS 앱",
+        "link": "https://news.hada.io/topic?id=38231"
       }
     ]
   },
   "dropped": {},
-  "outbox": [],
+  "outbox": [
+    {
+      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 10건이 피드에서 밀려나 알리지 못했습니다.",
+      "kind": "notice"
+    }
+  ],
   "rebase": {},
   "deferred": {
     "1": [
-      "https://news.hada.io/topic?id=38194",
-      "https://news.hada.io/topic?id=38195",
-      "https://news.hada.io/topic?id=38197",
-      "https://news.hada.io/topic?id=38198",
-      "https://news.hada.io/topic?id=38199",
-      "https://news.hada.io/topic?id=38200",
-      "https://news.hada.io/topic?id=38201",
-      "https://news.hada.io/topic?id=38202",
-      "https://news.hada.io/topic?id=38203",
-      "https://news.hada.io/topic?id=38204"
+      "https://news.hada.io/topic?id=38232",
+      "https://news.hada.io/topic?id=38233",
+      "https://news.hada.io/topic?id=38234",
+      "https://news.hada.io/topic?id=38236",
+      "https://news.hada.io/topic?id=38237",
+      "https://news.hada.io/topic?id=38239",
+      "https://news.hada.io/topic?id=38242",
+      "https://news.hada.io/topic?id=38246",
+      "https://news.hada.io/topic?id=38249",
+      "https://news.hada.io/topic?id=38250"
     ]
   },
   "lost": {},
