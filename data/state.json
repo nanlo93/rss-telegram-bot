@@ -309,56 +309,6 @@
   "pending": {
     "1": [
       {
-        "id": "https://news.hada.io/topic?id=37987",
-        "title": "Google DeepCrossAttention, 같은 모델 품질에 필요한 학습 시간을 최대 3분의 1로 단축",
-        "link": "https://news.hada.io/topic?id=37987"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37988",
-        "title": "Balatro 개발 연대기",
-        "link": "https://news.hada.io/topic?id=37988"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37989",
-        "title": "Automattic의 .php 최상위 도메인 신청에 반대 의견 잇따라",
-        "link": "https://news.hada.io/topic?id=37989"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37990",
-        "title": "Atari Homebrew Awards 취소",
-        "link": "https://news.hada.io/topic?id=37990"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37991",
-        "title": "임대인의 AI 비서가 월세 납부를 미뤄도 된다고 안내한 뒤 퇴거당한 여성",
-        "link": "https://news.hada.io/topic?id=37991"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37993",
-        "title": "Unkernel: 실제 Linux 커널을 WebAssembly로 컴파일",
-        "link": "https://news.hada.io/topic?id=37993"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37994",
-        "title": "ShellBench - 실제 에이전트 사용 패턴으로 만든 업무형 에이전트 벤치마크",
-        "link": "https://news.hada.io/topic?id=37994"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37995",
-        "title": "Show HN: DragDropMath - 직접 조작하며 감각으로 배우는 수학",
-        "link": "https://news.hada.io/topic?id=37995"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37996",
-        "title": "Tabernetes: 브라우저 탭을 노드로 사용하는 Kubernetes 클러스터",
-        "link": "https://news.hada.io/topic?id=37996"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=37998",
-        "title": "낙관적 업데이트가 신뢰를 갉아먹는 이유",
-        "link": "https://news.hada.io/topic?id=37998"
-      },
-      {
         "id": "https://news.hada.io/topic?id=38003",
         "title": "작별 인사: Heretic 개발 활동 종료와 저장소 아카이브",
         "link": "https://news.hada.io/topic?id=38003"
@@ -811,12 +761,7 @@
     ]
   },
   "dropped": {},
-  "outbox": [
-    {
-      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 10건이 피드에서 밀려나 알리지 못했습니다.",
-      "kind": "notice"
-    }
-  ],
+  "outbox": [],
   "rebase": {},
   "deferred": {
     "1": [
