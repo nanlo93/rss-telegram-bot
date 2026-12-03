@@ -2,6 +2,16 @@
   "update_offset": 241577164,
   "seen": {
     "1": [
+      "https://news.hada.io/topic?id=38304",
+      "https://news.hada.io/topic?id=38303",
+      "https://news.hada.io/topic?id=38300",
+      "https://news.hada.io/topic?id=38297",
+      "https://news.hada.io/topic?id=38294",
+      "https://news.hada.io/topic?id=38292",
+      "https://news.hada.io/topic?id=38290",
+      "https://news.hada.io/topic?id=38289",
+      "https://news.hada.io/topic?id=38287",
+      "https://news.hada.io/topic?id=38286",
       "https://news.hada.io/topic?id=38231",
       "https://news.hada.io/topic?id=38230",
       "https://news.hada.io/topic?id=38229",
@@ -291,17 +301,7 @@
       "https://news.hada.io/topic?id=37683",
       "https://news.hada.io/topic?id=37682",
       "https://news.hada.io/topic?id=37681",
-      "https://news.hada.io/topic?id=37680",
-      "https://news.hada.io/topic?id=37679",
-      "https://news.hada.io/topic?id=37678",
-      "https://news.hada.io/topic?id=37677",
-      "https://news.hada.io/topic?id=37676",
-      "https://news.hada.io/topic?id=37675",
-      "https://news.hada.io/topic?id=37673",
-      "https://news.hada.io/topic?id=37671",
-      "https://news.hada.io/topic?id=37670",
-      "https://news.hada.io/topic?id=37665",
-      "https://news.hada.io/topic?id=37664"
+      "https://news.hada.io/topic?id=37680"
     ]
   },
   "fails": {},
@@ -757,24 +757,79 @@
         "id": "https://news.hada.io/topic?id=38231",
         "title": "Show GN: HIMI – 기구 없이 집에서 하는 맨몸 운동, 체력을 재서 8주 계획을 짜 주는 iOS 앱",
         "link": "https://news.hada.io/topic?id=38231"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38286",
+        "title": "OpenSSH의 양자내성 암호화",
+        "link": "https://news.hada.io/topic?id=38286"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38287",
+        "title": "Amber Eye: 최상위 수준의 플레이에 다가가는 Slay the Spire 엔진",
+        "link": "https://news.hada.io/topic?id=38287"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38289",
+        "title": "Laravel, Rust와 Go 기반 풀스택 웹 프레임워크 공개",
+        "link": "https://news.hada.io/topic?id=38289"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38290",
+        "title": "Zig, 개선된 부동소수점 파서와 포매터 도입",
+        "link": "https://news.hada.io/topic?id=38290"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38292",
+        "title": "Laravel Go - Go용 풀스택 웹 프레임워크",
+        "link": "https://news.hada.io/topic?id=38292"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38294",
+        "title": "Michigan Left, 좌회전 사고를 줄이는 영리한 간선도로 설계",
+        "link": "https://news.hada.io/topic?id=38294"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38297",
+        "title": "양자내성암호 전환에 관한 공동 성명",
+        "link": "https://news.hada.io/topic?id=38297"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38300",
+        "title": "1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다",
+        "link": "https://news.hada.io/topic?id=38300"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38303",
+        "title": "Show GN: session-hub - OpenCode·Codex·Claude Code 세션을 한곳에서 찾아 이어서 실행",
+        "link": "https://news.hada.io/topic?id=38303"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38304",
+        "title": "캐나다 RCMP, 북한 ‘노트북 팜’ 운영 의심받는 브리티시컬럼비아주 주택 압수수색",
+        "link": "https://news.hada.io/topic?id=38304"
       }
     ]
   },
   "dropped": {},
-  "outbox": [],
+  "outbox": [
+    {
+      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 10건이 피드에서 밀려나 알리지 못했습니다.",
+      "kind": "notice"
+    }
+  ],
   "rebase": {},
   "deferred": {
     "1": [
-      "https://news.hada.io/topic?id=38232",
-      "https://news.hada.io/topic?id=38233",
-      "https://news.hada.io/topic?id=38234",
-      "https://news.hada.io/topic?id=38236",
-      "https://news.hada.io/topic?id=38237",
-      "https://news.hada.io/topic?id=38239",
-      "https://news.hada.io/topic?id=38242",
-      "https://news.hada.io/topic?id=38246",
-      "https://news.hada.io/topic?id=38249",
-      "https://news.hada.io/topic?id=38250"
+      "https://news.hada.io/topic?id=38305",
+      "https://news.hada.io/topic?id=38306",
+      "https://news.hada.io/topic?id=38307",
+      "https://news.hada.io/topic?id=38308",
+      "https://news.hada.io/topic?id=38310",
+      "https://news.hada.io/topic?id=38311",
+      "https://news.hada.io/topic?id=38312",
+      "https://news.hada.io/topic?id=38313",
+      "https://news.hada.io/topic?id=38314",
+      "https://news.hada.io/topic?id=38315"
     ]
   },
   "lost": {},
