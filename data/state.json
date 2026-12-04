@@ -309,56 +309,6 @@
   "pending": {
     "1": [
       {
-        "id": "https://news.hada.io/topic?id=38014",
-        "title": "정신 건강 자원과 정치 참여",
-        "link": "https://news.hada.io/topic?id=38014"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38016",
-        "title": "Novita, StreamLake 등은 ByteDance Ark 래퍼다",
-        "link": "https://news.hada.io/topic?id=38016"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38017",
-        "title": "컴퓨터병",
-        "link": "https://news.hada.io/topic?id=38017"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38018",
-        "title": "Show HN: Luciole Mono - 가독성을 고려해 설계한 터미널 글꼴",
-        "link": "https://news.hada.io/topic?id=38018"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38019",
-        "title": "Physics Breakthrough Simulator - AI에 “계속해”를 반복해 물리학을 뒤집는 풍자 클릭 게임",
-        "link": "https://news.hada.io/topic?id=38019"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38020",
-        "title": "Google, 곧 Android 개발자 주소를 전 세계에 공개",
-        "link": "https://news.hada.io/topic?id=38020"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38021",
-        "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
-        "link": "https://news.hada.io/topic?id=38021"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38022",
-        "title": "AI 개발 경쟁은 불가피하지 않다",
-        "link": "https://news.hada.io/topic?id=38022"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38023",
-        "title": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
-        "link": "https://news.hada.io/topic?id=38023"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38024",
-        "title": "Patrick Collison, 거리 시설물에 대해서는 틀렸습니다!",
-        "link": "https://news.hada.io/topic?id=38024"
-      },
-      {
         "id": "https://news.hada.io/topic?id=38026",
         "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
         "link": "https://news.hada.io/topic?id=38026"
@@ -811,12 +761,7 @@
     ]
   },
   "dropped": {},
-  "outbox": [
-    {
-      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 10건이 피드에서 밀려나 알리지 못했습니다.",
-      "kind": "notice"
-    }
-  ],
+  "outbox": [],
   "rebase": {},
   "deferred": {
     "1": [
