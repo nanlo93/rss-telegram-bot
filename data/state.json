@@ -309,56 +309,6 @@
   "pending": {
     "1": [
       {
-        "id": "https://news.hada.io/topic?id=38026",
-        "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
-        "link": "https://news.hada.io/topic?id=38026"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38027",
-        "title": "캘리포니아 Manhattan Beach 남서쪽 5km에서 규모 5.0 지진 발생",
-        "link": "https://news.hada.io/topic?id=38027"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38029",
-        "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
-        "link": "https://news.hada.io/topic?id=38029"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38030",
-        "title": "Minecraft, Bukkit, GPL에 관한 이야기 (2020)",
-        "link": "https://news.hada.io/topic?id=38030"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38031",
-        "title": "내 게임을 C3로 다시 작성했다",
-        "link": "https://news.hada.io/topic?id=38031"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38033",
-        "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
-        "link": "https://news.hada.io/topic?id=38033"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38035",
-        "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
-        "link": "https://news.hada.io/topic?id=38035"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38039",
-        "title": "PocketBase가 GitHub를 떠남",
-        "link": "https://news.hada.io/topic?id=38039"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38044",
-        "title": "도대체 무슨 일이 벌어지는지 이해하는 것의 중요성",
-        "link": "https://news.hada.io/topic?id=38044"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38046",
-        "title": "유출된 Rosstat 데이터에서 러시아군 전쟁 사망자 50만 명 드러나",
-        "link": "https://news.hada.io/topic?id=38046"
-      },
-      {
         "id": "https://news.hada.io/topic?id=38062",
         "title": "Show GN: 긴 프롬프트 대신 12개 독립 슬롯·레이어로 장면을 제어하는 AI 이미지 웹 스튜디오 SAIR",
         "link": "https://news.hada.io/topic?id=38062"
@@ -811,12 +761,7 @@
     ]
   },
   "dropped": {},
-  "outbox": [
-    {
-      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 6건이 피드에서 밀려나 알리지 못했습니다.",
-      "kind": "notice"
-    }
-  ],
+  "outbox": [],
   "rebase": {},
   "deferred": {
     "1": [
