@@ -2,6 +2,16 @@
   "update_offset": 241577164,
   "seen": {
     "1": [
+      "https://news.hada.io/topic?id=38346",
+      "https://news.hada.io/topic?id=38345",
+      "https://news.hada.io/topic?id=38342",
+      "https://news.hada.io/topic?id=38337",
+      "https://news.hada.io/topic?id=38335",
+      "https://news.hada.io/topic?id=38334",
+      "https://news.hada.io/topic?id=38333",
+      "https://news.hada.io/topic?id=38332",
+      "https://news.hada.io/topic?id=38331",
+      "https://news.hada.io/topic?id=38330",
       "https://news.hada.io/topic?id=38304",
       "https://news.hada.io/topic?id=38303",
       "https://news.hada.io/topic?id=38300",
@@ -291,17 +301,7 @@
       "https://news.hada.io/topic?id=37694",
       "https://news.hada.io/topic?id=37693",
       "https://news.hada.io/topic?id=37692",
-      "https://news.hada.io/topic?id=37691",
-      "https://news.hada.io/topic?id=37690",
-      "https://news.hada.io/topic?id=37689",
-      "https://news.hada.io/topic?id=37687",
-      "https://news.hada.io/topic?id=37686",
-      "https://news.hada.io/topic?id=37685",
-      "https://news.hada.io/topic?id=37684",
-      "https://news.hada.io/topic?id=37683",
-      "https://news.hada.io/topic?id=37682",
-      "https://news.hada.io/topic?id=37681",
-      "https://news.hada.io/topic?id=37680"
+      "https://news.hada.io/topic?id=37691"
     ]
   },
   "fails": {},
@@ -757,24 +757,79 @@
         "id": "https://news.hada.io/topic?id=38304",
         "title": "캐나다 RCMP, 북한 ‘노트북 팜’ 운영 의심받는 브리티시컬럼비아주 주택 압수수색",
         "link": "https://news.hada.io/topic?id=38304"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38330",
+        "title": "Tailscale v1.106의 양자내성 키 교환",
+        "link": "https://news.hada.io/topic?id=38330"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38331",
+        "title": "1분 미만의 CI",
+        "link": "https://news.hada.io/topic?id=38331"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38332",
+        "title": "워싱턴주 Redmond 경찰, AI 대규모 감시를 비밀리에 도입",
+        "link": "https://news.hada.io/topic?id=38332"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38333",
+        "title": "모든 소프트웨어는 형편없다 (2007)",
+        "link": "https://news.hada.io/topic?id=38333"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38334",
+        "title": "1.1.1.1은 회문이다",
+        "link": "https://news.hada.io/topic?id=38334"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38335",
+        "title": "Declare - 사람과 AI 에이전트를 위한 선언형 UI 언어",
+        "link": "https://news.hada.io/topic?id=38335"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38337",
+        "title": "macOS 27.3의 새로운 ‘손쉬운 사용’ 권한 경고는 지나치게 과도함",
+        "link": "https://news.hada.io/topic?id=38337"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38342",
+        "title": "수정하지 않은 7,480억 파라미터 DeepSeek-V4.1-Flash를 RTX 4090 한 장에서 실행",
+        "link": "https://news.hada.io/topic?id=38342"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38345",
+        "title": "한 남성이 자신의 1994년형 Jeep Cherokee를 ChatGPT에 연결함",
+        "link": "https://news.hada.io/topic?id=38345"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38346",
+        "title": "Show GN: 쇼츠 속 그 목소리를 쓸 수 있는 타입캐스트 공식 ChatGPT 플러그인",
+        "link": "https://news.hada.io/topic?id=38346"
       }
     ]
   },
   "dropped": {},
-  "outbox": [],
+  "outbox": [
+    {
+      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 10건이 피드에서 밀려나 알리지 못했습니다.",
+      "kind": "notice"
+    }
+  ],
   "rebase": {},
   "deferred": {
     "1": [
-      "https://news.hada.io/topic?id=38305",
-      "https://news.hada.io/topic?id=38306",
-      "https://news.hada.io/topic?id=38307",
-      "https://news.hada.io/topic?id=38308",
-      "https://news.hada.io/topic?id=38310",
-      "https://news.hada.io/topic?id=38311",
-      "https://news.hada.io/topic?id=38312",
-      "https://news.hada.io/topic?id=38313",
-      "https://news.hada.io/topic?id=38314",
-      "https://news.hada.io/topic?id=38315"
+      "https://news.hada.io/topic?id=38349",
+      "https://news.hada.io/topic?id=38350",
+      "https://news.hada.io/topic?id=38353",
+      "https://news.hada.io/topic?id=38355",
+      "https://news.hada.io/topic?id=38356",
+      "https://news.hada.io/topic?id=38357",
+      "https://news.hada.io/topic?id=38358",
+      "https://news.hada.io/topic?id=38359",
+      "https://news.hada.io/topic?id=38361",
+      "https://news.hada.io/topic?id=38362"
     ]
   },
   "lost": {},
