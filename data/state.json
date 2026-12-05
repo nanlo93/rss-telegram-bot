@@ -2,6 +2,16 @@
   "update_offset": 241577164,
   "seen": {
     "1": [
+      "https://news.hada.io/topic?id=38415",
+      "https://news.hada.io/topic?id=38414",
+      "https://news.hada.io/topic?id=38413",
+      "https://news.hada.io/topic?id=38412",
+      "https://news.hada.io/topic?id=38411",
+      "https://news.hada.io/topic?id=38410",
+      "https://news.hada.io/topic?id=38409",
+      "https://news.hada.io/topic?id=38408",
+      "https://news.hada.io/topic?id=38406",
+      "https://news.hada.io/topic?id=38405",
       "https://news.hada.io/topic?id=38396",
       "https://news.hada.io/topic?id=38395",
       "https://news.hada.io/topic?id=38394",
@@ -291,17 +301,7 @@
       "https://news.hada.io/topic?id=37749",
       "https://news.hada.io/topic?id=37748",
       "https://news.hada.io/topic?id=37745",
-      "https://news.hada.io/topic?id=37744",
-      "https://news.hada.io/topic?id=37743",
-      "https://news.hada.io/topic?id=37742",
-      "https://news.hada.io/topic?id=37741",
-      "https://news.hada.io/topic?id=37740",
-      "https://news.hada.io/topic?id=37739",
-      "https://news.hada.io/topic?id=37736",
-      "https://news.hada.io/topic?id=37734",
-      "https://news.hada.io/topic?id=37733",
-      "https://news.hada.io/topic?id=37732",
-      "https://news.hada.io/topic?id=37731"
+      "https://news.hada.io/topic?id=37744"
     ]
   },
   "fails": {},
@@ -757,24 +757,79 @@
         "id": "https://news.hada.io/topic?id=38396",
         "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
         "link": "https://news.hada.io/topic?id=38396"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38405",
+        "title": "P-256, ED25519, Curve25519를 사용하는 SSH 및 PGP 키를 찾아 교체하는 방법",
+        "link": "https://news.hada.io/topic?id=38405"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38406",
+        "title": "Show GN: Lyrimuse - 지금 듣는 노래 가사를 메뉴바·노치·화면 위에 띄워 주는 맥 앱",
+        "link": "https://news.hada.io/topic?id=38406"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38408",
+        "title": "Plain Text Accounting - 일반 텍스트 파일과 명령줄 도구로 하는 회계",
+        "link": "https://news.hada.io/topic?id=38408"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38409",
+        "title": "Show GN: awesome-pickle — 비서 AI(피클) 실전 레시피를 함께 모으는 오픈소스 저장소",
+        "link": "https://news.hada.io/topic?id=38409"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38410",
+        "title": "코딩과 바이브 코딩 사이의 스펙트럼",
+        "link": "https://news.hada.io/topic?id=38410"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38411",
+        "title": "Nvidia, 내부통제의 중대한 취약점으로 분기 보고서 제출 지연",
+        "link": "https://news.hada.io/topic?id=38411"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38412",
+        "title": "Show GN: EyeChase - Mac과 Windows에서 쓸 수 있는 눈 운동 앱",
+        "link": "https://news.hada.io/topic?id=38412"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38413",
+        "title": "Google Play Integrity, 대체 운영체제의 앱 이용을 차단",
+        "link": "https://news.hada.io/topic?id=38413"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38414",
+        "title": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
+        "link": "https://news.hada.io/topic?id=38414"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38415",
+        "title": "Show GN: 로컬 Qwen4 한국어 답의 한자 섞임, logit_bias 로 60건 중 0건까지 줄인 측정",
+        "link": "https://news.hada.io/topic?id=38415"
       }
     ]
   },
   "dropped": {},
-  "outbox": [],
+  "outbox": [
+    {
+      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 6건이 피드에서 밀려나 알리지 못했습니다.",
+      "kind": "notice"
+    }
+  ],
   "rebase": {},
   "deferred": {
     "1": [
-      "https://news.hada.io/topic?id=38398",
-      "https://news.hada.io/topic?id=38399",
-      "https://news.hada.io/topic?id=38400",
-      "https://news.hada.io/topic?id=38401",
-      "https://news.hada.io/topic?id=38402",
-      "https://news.hada.io/topic?id=38403",
-      "https://news.hada.io/topic?id=38405",
-      "https://news.hada.io/topic?id=38406",
-      "https://news.hada.io/topic?id=38408",
-      "https://news.hada.io/topic?id=38409"
+      "https://news.hada.io/topic?id=38416",
+      "https://news.hada.io/topic?id=38417",
+      "https://news.hada.io/topic?id=38418",
+      "https://news.hada.io/topic?id=38419",
+      "https://news.hada.io/topic?id=38420",
+      "https://news.hada.io/topic?id=38421",
+      "https://news.hada.io/topic?id=38422",
+      "https://news.hada.io/topic?id=38423",
+      "https://news.hada.io/topic?id=38424",
+      "https://news.hada.io/topic?id=38425"
     ]
   },
   "lost": {},
