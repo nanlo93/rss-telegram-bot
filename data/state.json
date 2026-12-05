@@ -2,6 +2,16 @@
   "update_offset": 241577164,
   "seen": {
     "1": [
+      "https://news.hada.io/topic?id=38386",
+      "https://news.hada.io/topic?id=38385",
+      "https://news.hada.io/topic?id=38384",
+      "https://news.hada.io/topic?id=38383",
+      "https://news.hada.io/topic?id=38382",
+      "https://news.hada.io/topic?id=38381",
+      "https://news.hada.io/topic?id=38380",
+      "https://news.hada.io/topic?id=38379",
+      "https://news.hada.io/topic?id=38377",
+      "https://news.hada.io/topic?id=38376",
       "https://news.hada.io/topic?id=38369",
       "https://news.hada.io/topic?id=38368",
       "https://news.hada.io/topic?id=38366",
@@ -291,17 +301,7 @@
       "https://news.hada.io/topic?id=37723",
       "https://news.hada.io/topic?id=37722",
       "https://news.hada.io/topic?id=37721",
-      "https://news.hada.io/topic?id=37719",
-      "https://news.hada.io/topic?id=37718",
-      "https://news.hada.io/topic?id=37717",
-      "https://news.hada.io/topic?id=37716",
-      "https://news.hada.io/topic?id=37714",
-      "https://news.hada.io/topic?id=37713",
-      "https://news.hada.io/topic?id=37712",
-      "https://news.hada.io/topic?id=37710",
-      "https://news.hada.io/topic?id=37708",
-      "https://news.hada.io/topic?id=37707",
-      "https://news.hada.io/topic?id=37705"
+      "https://news.hada.io/topic?id=37719"
     ]
   },
   "fails": {},
@@ -757,24 +757,79 @@
         "id": "https://news.hada.io/topic?id=38369",
         "title": "eMudhra의 d=4 개인키를 발견할 뻔한 이야기",
         "link": "https://news.hada.io/topic?id=38369"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38376",
+        "title": "스레드 없는 OS: 액터 모델",
+        "link": "https://news.hada.io/topic?id=38376"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38377",
+        "title": "터미널 에뮬레이터에 힌두스탄어를 입력할 수 없어 너무 슬프다",
+        "link": "https://news.hada.io/topic?id=38377"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38379",
+        "title": "미국 최상위 부유층 0.01%, 미국 역사상 가장 높은 부의 점유율 기록",
+        "link": "https://news.hada.io/topic?id=38379"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38380",
+        "title": "AI는 NSA가 2015년부터 알고 있던 암호 공격을 재발견했을까?",
+        "link": "https://news.hada.io/topic?id=38380"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38381",
+        "title": "Got PQC? - 웹사이트가 TLS 연결에 양자내성 키 교환을 쓰는지 확인하는 도구",
+        "link": "https://news.hada.io/topic?id=38381"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38382",
+        "title": "Wax: WebAssembly를 위한 사용자 친화적 문법",
+        "link": "https://news.hada.io/topic?id=38382"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38383",
+        "title": "HN 채용 동향",
+        "link": "https://news.hada.io/topic?id=38383"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38384",
+        "title": "OpenAI 매출 목표 미달 우려에 기술주 매도세 확산",
+        "link": "https://news.hada.io/topic?id=38384"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38385",
+        "title": "소프트웨어의 미래는 오픈소스다",
+        "link": "https://news.hada.io/topic?id=38385"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38386",
+        "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
+        "link": "https://news.hada.io/topic?id=38386"
       }
     ]
   },
   "dropped": {},
-  "outbox": [],
+  "outbox": [
+    {
+      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 6건이 피드에서 밀려나 알리지 못했습니다.",
+      "kind": "notice"
+    }
+  ],
   "rebase": {},
   "deferred": {
     "1": [
-      "https://news.hada.io/topic?id=38370",
-      "https://news.hada.io/topic?id=38371",
-      "https://news.hada.io/topic?id=38372",
-      "https://news.hada.io/topic?id=38373",
-      "https://news.hada.io/topic?id=38374",
-      "https://news.hada.io/topic?id=38375",
-      "https://news.hada.io/topic?id=38376",
-      "https://news.hada.io/topic?id=38377",
-      "https://news.hada.io/topic?id=38379",
-      "https://news.hada.io/topic?id=38380"
+      "https://news.hada.io/topic?id=38387",
+      "https://news.hada.io/topic?id=38388",
+      "https://news.hada.io/topic?id=38389",
+      "https://news.hada.io/topic?id=38390",
+      "https://news.hada.io/topic?id=38391",
+      "https://news.hada.io/topic?id=38392",
+      "https://news.hada.io/topic?id=38393",
+      "https://news.hada.io/topic?id=38394",
+      "https://news.hada.io/topic?id=38395",
+      "https://news.hada.io/topic?id=38396"
     ]
   },
   "lost": {},
