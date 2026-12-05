@@ -2,6 +2,16 @@
   "update_offset": 241577164,
   "seen": {
     "1": [
+      "https://news.hada.io/topic?id=38396",
+      "https://news.hada.io/topic?id=38395",
+      "https://news.hada.io/topic?id=38394",
+      "https://news.hada.io/topic?id=38393",
+      "https://news.hada.io/topic?id=38392",
+      "https://news.hada.io/topic?id=38391",
+      "https://news.hada.io/topic?id=38390",
+      "https://news.hada.io/topic?id=38389",
+      "https://news.hada.io/topic?id=38388",
+      "https://news.hada.io/topic?id=38387",
       "https://news.hada.io/topic?id=38386",
       "https://news.hada.io/topic?id=38385",
       "https://news.hada.io/topic?id=38384",
@@ -291,17 +301,7 @@
       "https://news.hada.io/topic?id=37734",
       "https://news.hada.io/topic?id=37733",
       "https://news.hada.io/topic?id=37732",
-      "https://news.hada.io/topic?id=37731",
-      "https://news.hada.io/topic?id=37730",
-      "https://news.hada.io/topic?id=37729",
-      "https://news.hada.io/topic?id=37728",
-      "https://news.hada.io/topic?id=37727",
-      "https://news.hada.io/topic?id=37726",
-      "https://news.hada.io/topic?id=37724",
-      "https://news.hada.io/topic?id=37723",
-      "https://news.hada.io/topic?id=37722",
-      "https://news.hada.io/topic?id=37721",
-      "https://news.hada.io/topic?id=37719"
+      "https://news.hada.io/topic?id=37731"
     ]
   },
   "fails": {},
@@ -757,6 +757,56 @@
         "id": "https://news.hada.io/topic?id=38386",
         "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
         "link": "https://news.hada.io/topic?id=38386"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38387",
+        "title": "양자 비상사태에서 대부분의 자금을 구하기 위한 하드 포크 방안 (2024)",
+        "link": "https://news.hada.io/topic?id=38387"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38388",
+        "title": "그대는 어떤 삼위일체 이단에 빠졌는가?",
+        "link": "https://news.hada.io/topic?id=38388"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38389",
+        "title": "Claude, 오래된 탈옥 공격에 여전히 취약",
+        "link": "https://news.hada.io/topic?id=38389"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38390",
+        "title": "Show HN: Weavon, 9.3MB Rust 바이너리로 Pandoc 99.93% 호환, 15~50배 빠르고 TeX 없이 PDF 생성",
+        "link": "https://news.hada.io/topic?id=38390"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38391",
+        "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
+        "link": "https://news.hada.io/topic?id=38391"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38392",
+        "title": "나는 개발자인가, 그저 구글 검색을 잘하는 사람인가? (2013)",
+        "link": "https://news.hada.io/topic?id=38392"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38393",
+        "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
+        "link": "https://news.hada.io/topic?id=38393"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38394",
+        "title": "트럭 사고로 희귀 도서 훼손, 오클랜드 남성의 미래가 뒤바뀜",
+        "link": "https://news.hada.io/topic?id=38394"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38395",
+        "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
+        "link": "https://news.hada.io/topic?id=38395"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38396",
+        "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
+        "link": "https://news.hada.io/topic?id=38396"
       }
     ]
   },
@@ -765,16 +815,16 @@
   "rebase": {},
   "deferred": {
     "1": [
-      "https://news.hada.io/topic?id=38387",
-      "https://news.hada.io/topic?id=38388",
-      "https://news.hada.io/topic?id=38389",
-      "https://news.hada.io/topic?id=38390",
-      "https://news.hada.io/topic?id=38391",
-      "https://news.hada.io/topic?id=38392",
-      "https://news.hada.io/topic?id=38393",
-      "https://news.hada.io/topic?id=38394",
-      "https://news.hada.io/topic?id=38395",
-      "https://news.hada.io/topic?id=38396"
+      "https://news.hada.io/topic?id=38398",
+      "https://news.hada.io/topic?id=38399",
+      "https://news.hada.io/topic?id=38400",
+      "https://news.hada.io/topic?id=38401",
+      "https://news.hada.io/topic?id=38402",
+      "https://news.hada.io/topic?id=38403",
+      "https://news.hada.io/topic?id=38405",
+      "https://news.hada.io/topic?id=38406",
+      "https://news.hada.io/topic?id=38408",
+      "https://news.hada.io/topic?id=38409"
     ]
   },
   "lost": {},
