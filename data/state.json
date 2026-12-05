@@ -309,56 +309,6 @@
   "pending": {
     "1": [
       {
-        "id": "https://news.hada.io/topic?id=38062",
-        "title": "Show GN: 긴 프롬프트 대신 12개 독립 슬롯·레이어로 장면을 제어하는 AI 이미지 웹 스튜디오 SAIR",
-        "link": "https://news.hada.io/topic?id=38062"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38063",
-        "title": "언어 모델링은 압축이다",
-        "link": "https://news.hada.io/topic?id=38063"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38064",
-        "title": "지옥 같은 소스 관리",
-        "link": "https://news.hada.io/topic?id=38064"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38065",
-        "title": "Cryptography Incident Review Group - 암호 분석의 진전을 검토하고 대응을 돕는 암호학자 그룹",
-        "link": "https://news.hada.io/topic?id=38065"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38066",
-        "title": "Show GN: Markdown Preview Editor & Diff - 미리보기에서 표를 고치고 바뀐 셀을 확인하는 VS Code 확장",
-        "link": "https://news.hada.io/topic?id=38066"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38067",
-        "title": "Gemini 사용으로 Google 계정 차단",
-        "link": "https://news.hada.io/topic?id=38067"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38068",
-        "title": "케이블 모뎀을 달았더니 감옥행 (1999)",
-        "link": "https://news.hada.io/topic?id=38068"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38070",
-        "title": "가족끼리 공유하는 2단계 인증 코드를 마련해야 하는 이유",
-        "link": "https://news.hada.io/topic?id=38070"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38071",
-        "title": "Hacker Laws - 개발자와 기술 전문가를 위한 법칙, 이론, 원칙 모음",
-        "link": "https://news.hada.io/topic?id=38071"
-      },
-      {
-        "id": "https://news.hada.io/topic?id=38072",
-        "title": "쿼리 언어로서의 Lua",
-        "link": "https://news.hada.io/topic?id=38072"
-      },
-      {
         "id": "https://news.hada.io/topic?id=38076",
         "title": "디자인 도구 호버 영역의 철저한 비교",
         "link": "https://news.hada.io/topic?id=38076"
@@ -811,12 +761,7 @@
     ]
   },
   "dropped": {},
-  "outbox": [
-    {
-      "text": "'GeekNews' 대기열이 가득 차 미뤄 둔 새 글 6건이 피드에서 밀려나 알리지 못했습니다.",
-      "kind": "notice"
-    }
-  ],
+  "outbox": [],
   "rebase": {},
   "deferred": {
     "1": [
